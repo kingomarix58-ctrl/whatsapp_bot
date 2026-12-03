@@ -1,0 +1,37 @@
+# Render Blueprint: one free web service = WhatsApp bot + web app + API.
+services:
+  - type: web
+    name: young-ceo-bot
+    runtime: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /health
+    envVars:
+      - key: OWNER_NUMBER
+        value: "2347034777523"
+      - key: PAIRING_NUMBER
+        value: "2347034777523"
+      - key: OWNER_EMAIL
+        value: kingomarix58@gmail.com
+      - key: PAY_BANK_NAME
+        value: OPay
+      - key: PAY_ACCOUNT_NUMBER
+        value: "9013045904"
+      - key: PAY_ACCOUNT_NAME
+        sync: false
+      - key: APP_SECRET
+        generateValue: true
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_KEY
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: PAYSTACK_SECRET_KEY
+        sync: false
