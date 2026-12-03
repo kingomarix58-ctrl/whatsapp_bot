@@ -1,0 +1,7 @@
+{
+  "appId": "com.youngceo.bot",
+  "appName": "YOUNG CEO BOT",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
